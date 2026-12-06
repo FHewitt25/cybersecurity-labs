@@ -2,7 +2,7 @@
 
 Hands-on labs I completed during the **Per Scholas Cybersecurity program (Atlanta, 2026)** and on TryHackMe and Blue Team Labs Online, written up in my own words: what I configured or investigated, the tools I used, and the security lesson from each one.
 
-> Labs 1–8 were built in Cisco Packet Tracer and a Linux Security Workstation VM; those scenarios are from the Cisco Networking Academy curriculum. Labs 9–12 cover Splunk, Active Directory, Wireshark and Windows endpoint work. The write-ups and findings are mine.
+> Labs 1–8 were built in Cisco Packet Tracer and a Linux Security Workstation VM; those scenarios are from the Cisco Networking Academy curriculum. Labs 9–15 cover Splunk, Active Directory, Wireshark, Windows endpoint work, AI-assisted SOC triage, Zero Trust design and vulnerability management. The write-ups and findings are mine.
 
 ## Lab index
 
@@ -20,10 +20,15 @@ Hands-on labs I completed during the **Per Scholas Cybersecurity program (Atlant
 | 10 | [Active Directory compromise recovery](labs/10-active-directory-compromise-recovery.md) | Incident response | AD containment, attack pattern, root cause, hardening |
 | 11 | [Network traffic & incident investigations](labs/11-network-traffic-incident-investigations.md) | SOC investigation | Wireshark, IOCs, ransomware analysis, alert triage |
 | 12 | [Windows endpoint hardening & administration](labs/12-windows-endpoint-hardening.md) | Endpoint security / IT admin | BitLocker, Group Policy, firewall, least privilege |
+| 13 | [AI-assisted SOC triage: fileless PowerShell attack](labs/13-ai-assisted-soc-triage-powershell.md) | SOC triage / AI | Base64 decoding, IOCs, Splunk SPL hunt, MITRE ATT&CK, prompt engineering |
+| 14 | [Zero Trust architecture redesign (AI-assisted)](labs/14-zero-trust-architecture-redesign.md) | Security architecture / AI | Micro-segmentation, MFA, Conditional Access, WAF, SASE, redundancy |
+| 15 | [Reconnaissance, vulnerability scanning & web attack detection](labs/15-vulnerability-management-recon.md) | Vulnerability management | Nmap, vulnerability scans, SQL injection, WAF |
 
 ## Why these matter for SOC, IT operations and IT support roles
-- **Detection and investigation** (labs 9–11) are the daily work of a SOC: get the right logs into the SIEM, alert on what matters, and turn traffic and alerts into a clear timeline.
+- **Detection and investigation** (labs 9–11, 13) are the daily work of a SOC: get the right logs into the SIEM, alert on what matters, and turn traffic and alerts into a clear timeline.
 - **Hardening and access control** (labs 1, 3, 12) are what analysts check first when an alert fires: was the drive encrypted, was the default password changed, did the user have more rights than they needed?
+- **AI in the SOC** (labs 13–14): using generative AI to decode attacks, draft SIEM queries and design architecture, while checking its work instead of trusting it blindly.
+- **Vulnerability management** (lab 15): finding exposed ports, services and weaknesses before attackers do.
 - **Networking fundamentals** (NAT, DHCP, MAC/IP, routing) are how you read logs and packet captures and trace where traffic really came from.
 - **Risk assessment and OWASP** connect technical findings to business impact, which is how incidents get prioritized.
 
